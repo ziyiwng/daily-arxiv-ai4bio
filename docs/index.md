@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Auto-Evolved Kits for Nucleic Acid Design**|Amit Kohli et.al.|[2612.13014](https://arxiv.org/abs/2612.13014)|null|
+|**2026-12-08**|**Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting**|Defne Ozguven et.al.|[2612.12705](https://arxiv.org/abs/2612.12705)|null|
+|**2026-12-07**|**A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year**|Travis A. O'Brien et.al.|[2612.11637](https://arxiv.org/abs/2612.11637)|null|
 |**2026-12-07**|**MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation**|Bojun Jin et.al.|[2612.10920](https://arxiv.org/abs/2612.10920)|null|
 |**2026-12-07**|**HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers**|Lina Bellahmidi et.al.|[2612.10718](https://arxiv.org/abs/2612.10718)|null|
 |**2026-12-06**|**Independent Detection and Gaia DR4 Statistical Validation of TIC~9066956~b (TIC~9066956.01): An Ultra-Short-Period Sub-Neptune in the Hot Neptunian Desert Orbiting an Isolated M3.5V Dwarf**|Federico Velardo et.al.|[2612.10001](https://arxiv.org/abs/2612.10001)|null|
@@ -554,6 +557,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections**|Sparsh Roy et.al.|[2612.13346](https://arxiv.org/abs/2612.13346)|null|
+|**2026-12-08**|**Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria**|Maciej Wiatrak et.al.|[2612.13125](https://arxiv.org/abs/2612.13125)|null|
+|**2026-12-08**|**Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints**|Philippe Dague et.al.|[2612.13113](https://arxiv.org/abs/2612.13113)|null|
+|**2026-12-08**|**Elastocapillary Dynamics of Twistable Filaments in Multicomponent Fluids**|Sihan Liu et.al.|[2612.12752](https://arxiv.org/abs/2612.12752)|null|
+|**2026-12-08**|**RiboLoop: A parameter-efficient and interpretable RNA foundation Model**|Jiahao Zhang et.al.|[2612.12434](https://arxiv.org/abs/2612.12434)|null|
+|**2026-12-08**|**Bayesian Time-to-event Density Regression with Application to High Dimensional Data**|Arnab Kumar Maity et.al.|[2612.12402](https://arxiv.org/abs/2612.12402)|null|
+|**2026-12-08**|**PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale**|Christophe Thomassin et.al.|[2612.12226](https://arxiv.org/abs/2612.12226)|null|
+|**2026-12-07**|**DiaRef: Exact and Incremental DIAMOND Searches Across Reference Releases**|Joshua Terranova et.al.|[2612.12074](https://arxiv.org/abs/2612.12074)|null|
+|**2026-12-07**|**Laminar: Querying Biology at Any Scale with Tissue Embedding Fields**|Elyas Heidari et.al.|[2612.12003](https://arxiv.org/abs/2612.12003)|null|
+|**2026-12-07**|**Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA**|Alexander Möllers et.al.|[2612.11642](https://arxiv.org/abs/2612.11642)|null|
 |**2026-12-07**|**The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes**|Iva Janković et.al.|[2612.10874](https://arxiv.org/abs/2612.10874)|null|
 |**2026-12-07**|**BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**|Alejandro Lozano et.al.|[2612.10515](https://arxiv.org/abs/2612.10515)|null|
 |**2026-12-07**|**GRGreP: Pruning Gene Modification Strategies for Growth-Coupled Production via Tseitin Transformation and Rank-Guided Greedy Search**|Yier Ma et.al.|[2612.10363](https://arxiv.org/abs/2612.10363)|null|
@@ -1287,6 +1300,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections**|Sparsh Roy et.al.|[2612.13346](https://arxiv.org/abs/2612.13346)|null|
+|**2026-12-07**|**Laminar: Querying Biology at Any Scale with Tissue Embedding Fields**|Elyas Heidari et.al.|[2612.12003](https://arxiv.org/abs/2612.12003)|null|
+|**2026-12-07**|**Disentangling the causal roles of cell state and abundance in spatial omics**|Amir Asiaee et.al.|[2612.11625](https://arxiv.org/abs/2612.11625)|null|
 |**2026-12-07**|**PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images**|Yi Tian et.al.|[2612.10692](https://arxiv.org/abs/2612.10692)|null|
 |**2026-12-06**|**Learning Feedforward Actions with Flow Matching for Remote Magnetic Levitation**|Cristiano Sartini et.al.|[2612.09942](https://arxiv.org/abs/2612.09942)|null|
 |**2026-12-04**|**Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology**|Bai Sun et.al.|[2612.07070](https://arxiv.org/abs/2612.07070)|null|
@@ -1525,7 +1541,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-07**|**BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design**|Guozheng Sun et.al.|[2612.10870](https://arxiv.org/abs/2612.10870)|null|
 |**2026-12-07**|**HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers**|Lina Bellahmidi et.al.|[2612.10718](https://arxiv.org/abs/2612.10718)|null|
-|**2026-12-07**|**Downstream Transfer of Scaling in Molecular Language Models**|Gor Simonyan et.al.|[2612.10613](https://arxiv.org/abs/2612.10613)|null|
+|**2026-12-08**|**Downstream Transfer of Scaling in Molecular Language Models**|Gor Simonyan et.al.|[2612.10613](https://arxiv.org/abs/2612.10613)|null|
 |**2026-12-05**|**Draw Once, Tell the Story: Multi-Shot Video Generation from a Single Character Sketch**|Arkaprabha Basu et.al.|[2612.09101](https://arxiv.org/abs/2612.09101)|null|
 |**2026-12-04**|**HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction**|Kawther Makhlouf et.al.|[2612.08413](https://arxiv.org/abs/2612.08413)|null|
 |**2026-12-04**|**GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking**|Patrick Soga et.al.|[2612.08281](https://arxiv.org/abs/2612.08281)|null|
@@ -1818,6 +1834,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Maria-Florina Balcan et.al.|[2612.13634](https://arxiv.org/abs/2612.13634)|null|
+|**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Ruizhang Xu et.al.|[2612.13372](https://arxiv.org/abs/2612.13372)|null|
+|**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Shenghan Lin et.al.|[2612.13002](https://arxiv.org/abs/2612.13002)|null|
+|**2026-12-08**|**Rethinking Masking Policies for Federated Masked Image Modeling under Data Heterogeneity**|Xuanyu Chen et.al.|[2612.12804](https://arxiv.org/abs/2612.12804)|null|
+|**2026-12-08**|**Advances in Neural Optimal Transport**|Théo Uscidda et.al.|[2612.12713](https://arxiv.org/abs/2612.12713)|null|
+|**2026-12-08**|**Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks**|Seongjin Choi et.al.|[2612.12346](https://arxiv.org/abs/2612.12346)|null|
+|**2026-12-08**|**Robustness in Foundation Models**|Ghassan AlRegib et.al.|[2612.12299](https://arxiv.org/abs/2612.12299)|null|
+|**2026-12-08**|**SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions**|Youchao Zhang et.al.|[2612.12251](https://arxiv.org/abs/2612.12251)|null|
+|**2026-12-07**|**AnchorFlowNet: Extreme Point Cloud Upsampling via Point-Anchored Completion and Distribution-Aware Flow Matching**|Guowei Fu et.al.|[2612.12213](https://arxiv.org/abs/2612.12213)|null|
+|**2026-12-07**|**BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation**|Yunxiang Liu et.al.|[2612.12152](https://arxiv.org/abs/2612.12152)|null|
 |**2026-12-07**|**Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models**|Aryan Das et.al.|[2612.11542](https://arxiv.org/abs/2612.11542)|null|
 |**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Yanping Wu et.al.|[2612.11458](https://arxiv.org/abs/2612.11458)|null|
 |**2026-12-07**|**Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks**|Ryuji Yamaguchi et.al.|[2612.11327](https://arxiv.org/abs/2612.11327)|null|
@@ -3129,6 +3155,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**A standardized schema for automated meta-analysis of white-matter tracts literature**|Stephen Kiilu et.al.|[2612.13658](https://arxiv.org/abs/2612.13658)|null|
+|**2026-12-08**|**LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution**|Jihao Zhao et.al.|[2612.13521](https://arxiv.org/abs/2612.13521)|null|
+|**2026-12-08**|**Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints**|Philippe Dague et.al.|[2612.13113](https://arxiv.org/abs/2612.13113)|null|
+|**2026-12-08**|**Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning**|Bastien Dussard et.al.|[2612.13060](https://arxiv.org/abs/2612.13060)|null|
+|**2026-12-08**|**When "Agreed" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation**|Akash Bonagiri et.al.|[2612.12333](https://arxiv.org/abs/2612.12333)|null|
+|**2026-12-08**|**A differential geometry of gene regulatory networks**|Joseph A. Landsittel et.al.|[2612.12288](https://arxiv.org/abs/2612.12288)|null|
 |**2026-12-07**|**Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations**|Joongyeub Yeo et.al.|[2612.11450](https://arxiv.org/abs/2612.11450)|null|
 |**2026-12-07**|**Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task**|Alexander Boldachev et.al.|[2612.10909](https://arxiv.org/abs/2612.10909)|null|
 |**2026-12-07**|**OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data**|Yisen Gao et.al.|[2612.10226](https://arxiv.org/abs/2612.10226)|null|
@@ -3831,6 +3863,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Interpreting adversarial evidence in risk-based assurance of complex models**|Domenic Di Francesco et.al.|[2612.13586](https://arxiv.org/abs/2612.13586)|null|
+|**2026-12-08**|**Fast Detection of Abrupt Changes in Epidemiological Models**|Florian Pein et.al.|[2612.13515](https://arxiv.org/abs/2612.13515)|null|
+|**2026-12-08**|**How To Make Good AFM Tip Terminations?**|Mithun Manikandan et.al.|[2612.13363](https://arxiv.org/abs/2612.13363)|null|
+|**2026-12-08**|**Ambient Scribing as a Contrast Agent for Clinical Documentation**|Naren Akash et.al.|[2612.13360](https://arxiv.org/abs/2612.13360)|null|
+|**2026-12-08**|**Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation**|Praveenbalaji Rajendran et.al.|[2612.13337](https://arxiv.org/abs/2612.13337)|null|
+|**2026-12-08**|**Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe $_{5-x}$GeTe$_2$**|Khadiza Ali et.al.|[2612.13319](https://arxiv.org/abs/2612.13319)|null|
+|**2026-12-08**|**3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation**|Huamin Wang et.al.|[2612.13244](https://arxiv.org/abs/2612.13244)|null|
+|**2026-12-08**|**Multimodal large language models can match human raters when comparing the quality of photoacoustic images**|Janek Gröhl et.al.|[2612.13242](https://arxiv.org/abs/2612.13242)|null|
+|**2026-12-08**|**UnMix-SEM: Uncalibrated Multi-Detector Intrinsics Extraction and Denoising in Single-View Scanning Electron Microscopy**|Marek Konecny et.al.|[2612.13210](https://arxiv.org/abs/2612.13210)|null|
+|**2026-12-08**|**MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation**|Huamin Wang et.al.|[2612.13165](https://arxiv.org/abs/2612.13165)|null|
 |**2026-12-07**|**PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians**|Zhifeng Wang et.al.|[2612.11417](https://arxiv.org/abs/2612.11417)|null|
 |**2026-12-07**|**Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks**|Ryuji Yamaguchi et.al.|[2612.11327](https://arxiv.org/abs/2612.11327)|null|
 |**2026-12-07**|**PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10922](https://arxiv.org/abs/2612.10922)|null|
