@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
@@ -18,7 +18,7 @@ layout: default
 |**2026-12-06**|**NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling**|Chris Hayduk et.al.|[2612.09436](https://arxiv.org/abs/2612.09436)|null|
 |**2026-12-05**|**The Mechanical Signature of Energetic Frustration in Proteins**|Yuxiang Zheng et.al.|[2612.09026](https://arxiv.org/abs/2612.09026)|null|
 |**2026-12-05**|**ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation**|Huan Liu et.al.|[2612.08651](https://arxiv.org/abs/2612.08651)|null|
-|**2026-12-05**|**SimpleFold2: Efficient Biomolecular Co-folding with Transformers**|Yuyang Wang et.al.|[2612.08478](https://arxiv.org/abs/2612.08478)|null|
+|**2026-12-08**|**SimpleFold2: Efficient Biomolecular Co-folding with Transformers**|Yuyang Wang et.al.|[2612.08478](https://arxiv.org/abs/2612.08478)|null|
 |**2026-12-04**|**HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction**|Kawther Makhlouf et.al.|[2612.08413](https://arxiv.org/abs/2612.08413)|null|
 |**2026-12-04**|**Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation**|Xinyan Zhao et.al.|[2612.08387](https://arxiv.org/abs/2612.08387)|null|
 |**2026-12-04**|**Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations**|Patrick Soga et.al.|[2612.08313](https://arxiv.org/abs/2612.08313)|null|
@@ -443,6 +443,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Conditional Walk-Jump Sampling: Predictor-Free Guidance for Antibody Design**|Taylor Joren et.al.|[2612.14017](https://arxiv.org/abs/2612.14017)|null|
 |**2026-12-01**|**RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video**|Wenqi Jia et.al.|[2612.01173](https://arxiv.org/abs/2612.01173)|null|
 |**2026-11-30**|**Scaling Proactive Compute: When Agents Anticipate the Task**|Shayan Talaei et.al.|[2612.00191](https://arxiv.org/abs/2612.00191)|null|
 |**2026-11-30**|**Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering**|Fernando Perez Tapia et.al.|[2611.41208](https://arxiv.org/abs/2611.41208)|null|
@@ -557,6 +558,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Phase-leading simulated bifurcation for combinatorial optimization**|Rui Zhang et.al.|[2612.14745](https://arxiv.org/abs/2612.14745)|null|
+|**2026-12-09**|**The permutation limit of random discrete interval exchange transformations**|Dávid Foris et.al.|[2612.14615](https://arxiv.org/abs/2612.14615)|null|
+|**2026-12-08**|**Eighty years of computing and billions of years of evolution: time is information**|Li Gan et.al.|[2612.13830](https://arxiv.org/abs/2612.13830)|null|
 |**2026-12-08**|**Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections**|Sparsh Roy et.al.|[2612.13346](https://arxiv.org/abs/2612.13346)|null|
 |**2026-12-08**|**Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria**|Maciej Wiatrak et.al.|[2612.13125](https://arxiv.org/abs/2612.13125)|null|
 |**2026-12-08**|**Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints**|Philippe Dague et.al.|[2612.13113](https://arxiv.org/abs/2612.13113)|null|
@@ -1539,6 +1543,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Multistatic UAV Detection, Localization, and Velocity Estimation from 5G Uplink Pilots**|Wenyu Huang et.al.|[2612.13886](https://arxiv.org/abs/2612.13886)|null|
 |**2026-12-07**|**BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design**|Guozheng Sun et.al.|[2612.10870](https://arxiv.org/abs/2612.10870)|null|
 |**2026-12-07**|**HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers**|Lina Bellahmidi et.al.|[2612.10718](https://arxiv.org/abs/2612.10718)|null|
 |**2026-12-08**|**Downstream Transfer of Scaling in Molecular Language Models**|Gor Simonyan et.al.|[2612.10613](https://arxiv.org/abs/2612.10613)|null|
@@ -1834,6 +1839,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](https://arxiv.org/abs/2612.15485)|null|
+|**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Luchao Qi et.al.|[2612.15464](https://arxiv.org/abs/2612.15464)|null|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351](https://arxiv.org/abs/2612.15351)|null|
+|**2026-12-09**|**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**|Xiaoquan Sun et.al.|[2612.15177](https://arxiv.org/abs/2612.15177)|null|
+|**2026-12-09**|**PRESAGE: Predictive RErouting for Safe Action GEneration**|Gabriel Peixoto de Carvalho et.al.|[2612.14886](https://arxiv.org/abs/2612.14886)|null|
+|**2026-12-09**|**Multi-Reference Steering of Frozen Image Generators via Learned Feedback and Spatial Composition**|Mahdi Safari et.al.|[2612.14843](https://arxiv.org/abs/2612.14843)|null|
+|**2026-12-09**|**Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin**|Haorun Jia et.al.|[2612.14764](https://arxiv.org/abs/2612.14764)|null|
+|**2026-12-09**|**FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation**|Zizhe Wang et.al.|[2612.14717](https://arxiv.org/abs/2612.14717)|null|
+|**2026-12-09**|**Latent Motion Alignment for Video Diffusion**|Nick Stracke et.al.|[2612.14631](https://arxiv.org/abs/2612.14631)|null|
+|**2026-12-09**|**NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space**|Yecong Wan et.al.|[2612.14469](https://arxiv.org/abs/2612.14469)|null|
 |**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Maria-Florina Balcan et.al.|[2612.13634](https://arxiv.org/abs/2612.13634)|null|
 |**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Ruizhang Xu et.al.|[2612.13372](https://arxiv.org/abs/2612.13372)|null|
 |**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Shenghan Lin et.al.|[2612.13002](https://arxiv.org/abs/2612.13002)|null|
@@ -3155,6 +3170,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Shared roots, national divides: Mapping the commercial data supply network for large language models**|Haolang Zhao et.al.|[2612.15301](https://arxiv.org/abs/2612.15301)|null|
+|**2026-12-09**|**CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction**|Jixuan Peng et.al.|[2612.14516](https://arxiv.org/abs/2612.14516)|null|
+|**2026-12-08**|**Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies**|Chandan Rajah et.al.|[2612.14093](https://arxiv.org/abs/2612.14093)|null|
+|**2026-12-08**|**AMISecOnto: An Ontology-Driven Framework for NIS2-Aligned Cybersecurity Analysis in Academic Management Information Systems**|Bruno Lourenço et.al.|[2612.13916](https://arxiv.org/abs/2612.13916)|null|
 |**2026-12-08**|**A standardized schema for automated meta-analysis of white-matter tracts literature**|Stephen Kiilu et.al.|[2612.13658](https://arxiv.org/abs/2612.13658)|null|
 |**2026-12-08**|**LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution**|Jihao Zhao et.al.|[2612.13521](https://arxiv.org/abs/2612.13521)|null|
 |**2026-12-08**|**Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints**|Philippe Dague et.al.|[2612.13113](https://arxiv.org/abs/2612.13113)|null|
@@ -3863,6 +3882,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[2612.15465](https://arxiv.org/abs/2612.15465)|null|
+|**2026-12-09**|**Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework**|Haozhou Sun et.al.|[2612.15430](https://arxiv.org/abs/2612.15430)|null|
+|**2026-12-09**|**Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation**|Amin Golnari et.al.|[2612.15184](https://arxiv.org/abs/2612.15184)|null|
+|**2026-12-09**|**Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design**|Johanna Byloff et.al.|[2612.15011](https://arxiv.org/abs/2612.15011)|null|
+|**2026-12-09**|**Unsupervised Tissue Segmentation of Histopathological Whole Slide Images**|Daniel Menges et.al.|[2612.14987](https://arxiv.org/abs/2612.14987)|null|
+|**2026-12-09**|**Large-Area Interlayer Domain Formation in 3R-MoS $_2$ by Gold-Assisted Exfoliation: Towards Scalable Moiré Engineering**|Mariana M. Gomes et.al.|[2612.14940](https://arxiv.org/abs/2612.14940)|null|
+|**2026-12-09**|**Spatial filtering for two-photon excited fluorescence microscopy by using a wave-guiding grating**|Lina Grineviciute et.al.|[2612.14902](https://arxiv.org/abs/2612.14902)|null|
+|**2026-12-09**|**Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability**|Tongfu Lü et.al.|[2612.14749](https://arxiv.org/abs/2612.14749)|null|
+|**2026-12-09**|**Rethinking Capacity in Lightweight 3D Medical Image Segmentation**|Xinyu Tong et.al.|[2612.14732](https://arxiv.org/abs/2612.14732)|null|
+|**2026-12-09**|**MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine**|Chia-Hao Chang et.al.|[2612.14169](https://arxiv.org/abs/2612.14169)|null|
 |**2026-12-08**|**Interpreting adversarial evidence in risk-based assurance of complex models**|Domenic Di Francesco et.al.|[2612.13586](https://arxiv.org/abs/2612.13586)|null|
 |**2026-12-08**|**Fast Detection of Abrupt Changes in Epidemiological Models**|Florian Pein et.al.|[2612.13515](https://arxiv.org/abs/2612.13515)|null|
 |**2026-12-08**|**How To Make Good AFM Tip Terminations?**|Mithun Manikandan et.al.|[2612.13363](https://arxiv.org/abs/2612.13363)|null|
