@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model**|Lauren Michelle Lui et.al.|[2612.25540](https://arxiv.org/abs/2612.25540)|null|
+|**2026-12-15**|**Allosteric pathways revisited: conduction without a dominant path**|Nobuyuki Ota et.al.|[2612.25498](https://arxiv.org/abs/2612.25498)|null|
 |**2026-12-15**|**EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction**|Yijingxiu Lu et.al.|[2612.23929](https://arxiv.org/abs/2612.23929)|null|
 |**2026-12-15**|**Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes**|Junseok Lee et.al.|[2612.23719](https://arxiv.org/abs/2612.23719)|null|
 |**2026-12-15**|**DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates**|Sejin Na et.al.|[2612.23629](https://arxiv.org/abs/2612.23629)|null|
@@ -576,6 +578,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model**|Lauren Michelle Lui et.al.|[2612.25540](https://arxiv.org/abs/2612.25540)|null|
 |**2026-12-14**|**Redefining Sequencing Data Representation Enables Efficient Storage and Scalable Computational Omics**|Adrian Tkachenko et.al.|[2612.23375](https://arxiv.org/abs/2612.23375)|null|
 |**2026-12-14**|**What Repeats Is Heritable: Finding Latent Phenotypes in Image Embeddings of Replicated Field Trials**|Mike Boss et.al.|[2612.21888](https://arxiv.org/abs/2612.21888)|null|
 |**2026-12-13**|**Learning Sparse Covariate Adjustments for Fast and Interpretable Multiple Testing**|SongEun Kim et.al.|[2612.21098](https://arxiv.org/abs/2612.21098)|null|
@@ -1883,6 +1886,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Litao Liu et.al.|[2612.25728](https://arxiv.org/abs/2612.25728)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](https://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](https://arxiv.org/abs/2612.24425)|null|
 |**2026-12-15**|**Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification**|Pingping Zhang et.al.|[2612.24355](https://arxiv.org/abs/2612.24355)|null|
@@ -3254,6 +3258,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**An evidence-traceable knowledge graph of dengue research cases**|Xueying Zhang et.al.|[2612.25748](https://arxiv.org/abs/2612.25748)|null|
+|**2026-12-15**|**Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views**|Thomas Paviot et.al.|[2612.25357](https://arxiv.org/abs/2612.25357)|null|
 |**2026-12-14**|**Attributive Foundations: A Pre-Logical Theory of Attributed Structures and Lax Signature Squares**|Yuri Ximenes Lecca et.al.|[2612.25049](https://arxiv.org/abs/2612.25049)|null|
 |**2026-12-15**|**A Structural Depth Ordering of Human and AI Lexicons via Ontological Differentiation: A New Semantics-Based Analytical Framework**|Pablo Garcia-Cuadrillero et.al.|[2612.24619](https://arxiv.org/abs/2612.24619)|null|
 |**2026-12-15**|**AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation**|Aiman Al Masoud et.al.|[2612.24231](https://arxiv.org/abs/2612.24231)|null|
@@ -3998,6 +4004,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement**|Ying Cao et.al.|[2612.25778](https://arxiv.org/abs/2612.25778)|null|
+|**2026-12-16**|**PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images**|Jingxian Xu et.al.|[2612.25765](https://arxiv.org/abs/2612.25765)|null|
+|**2026-12-16**|**An evidence-traceable knowledge graph of dengue research cases**|Xueying Zhang et.al.|[2612.25748](https://arxiv.org/abs/2612.25748)|null|
+|**2026-12-15**|**Realigning Generative Priors for Mismatched Inverse Problems**|Timofey Efimov et.al.|[2612.25626](https://arxiv.org/abs/2612.25626)|null|
+|**2026-12-15**|**Unraveling hidden structures in embedded nanoparticle Moiré patterns using multislice electron ptychography**|Aaditya Bhat et.al.|[2612.25580](https://arxiv.org/abs/2612.25580)|null|
+|**2026-12-15**|**Deep coherent anti-Stokes Raman scattering imaging via wavefront shaping**|Shupeng Zhao et.al.|[2612.25531](https://arxiv.org/abs/2612.25531)|null|
+|**2026-12-15**|**Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification**|Fuping Wu et.al.|[2612.25528](https://arxiv.org/abs/2612.25528)|null|
+|**2026-12-15**|**Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs**|Gexin Huang et.al.|[2612.25499](https://arxiv.org/abs/2612.25499)|null|
 |**2026-12-15**|**KAAN: Kolmogorov-Arnold attention network for medical image segmentation**|Dalia Alzu'bi et.al.|[2612.25130](https://arxiv.org/abs/2612.25130)|null|
 |**2026-12-15**|**Crystallographic texture and magnetic anisotropy of CeCo5 nanomagnets with functional gradient prepared via a simple melt-spinning route**|Liang Zha et.al.|[2612.24738](https://arxiv.org/abs/2612.24738)|null|
 |**2026-12-15**|**Machine-learning inference of high-order moiré modulations in van der Waals heterostructures**|Liwei Jing et.al.|[2612.24694](https://arxiv.org/abs/2612.24694)|null|
