@@ -425,7 +425,7 @@ layout: default
 |**2026-12-04**|**Sparse Autoencoder Features Causally Influence Active-Site Token Predictions**|Amartya Hatua et.al.|[2612.07896](https://arxiv.org/abs/2612.07896)|null|
 |**2026-11-09**|**KineCouple: Substrate-conditioned residual readout for enzyme kinetic prediction**|Chun Kang et.al.|[2611.09377](https://arxiv.org/abs/2611.09377)|null|
 |**2026-11-05**|**RIVER: Evidence-guided multi-agent retrieval for enzyme--reaction discovery**|Yifan Chang et.al.|[2611.07757](https://arxiv.org/abs/2611.07757)|null|
-|**2026-11-08**|**EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design**| Genoria AI Team et.al.|[2611.06321](https://arxiv.org/abs/2611.06321)|null|
+|**2026-11-08**|**EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design**|Genoria AI Team et.al.|[2611.06321](https://arxiv.org/abs/2611.06321)|null|
 |**2026-10-17**|**Do in-silico metrics filter designed enzymes for catalysis?**|Ziqi Zhang et.al.|[2610.24437](https://arxiv.org/abs/2610.24437)|null|
 |**2026-10-12**|**PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models**|Max Achterweust et.al.|[2610.16980](https://arxiv.org/abs/2610.16980)|null|
 |**2026-09-28**|**Waggle: Learning One Anonymous Local Law for Self-Organizing LLM Swarms**|Mingxi Zou et.al.|[2609.34136](https://arxiv.org/abs/2609.34136)|null|
@@ -467,7 +467,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-17**|**Latent-X3: Antibody Design for Frontier Therapeutic Challenges**| Latent Labs Team et.al.|[2612.28900](https://arxiv.org/abs/2612.28900)|null|
+|**2026-12-17**|**Latent-X3: Antibody Design for Frontier Therapeutic Challenges**|Latent Labs Team et.al.|[2612.28900](https://arxiv.org/abs/2612.28900)|null|
 |**2026-12-13**|**Do Large Language Models Read Mental States Consistently? Assessing Mental-State Recognition Using the Reading the Mind in the Eyes Test**|Thi Phuong Anh Dang et.al.|[2612.28693](https://arxiv.org/abs/2612.28693)|null|
 |**2026-12-15**|**Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search**|Yanji He et.al.|[2612.24822](https://arxiv.org/abs/2612.24822)|null|
 |**2026-12-15**|**EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction**|Yijingxiu Lu et.al.|[2612.23929](https://arxiv.org/abs/2612.23929)|null|
