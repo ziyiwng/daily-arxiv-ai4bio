@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -20,6 +20,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**What Language Model Agents Can Infer from the Weights of DNA and Protein Models**|Charalampos Koilakos et.al.|[2612.39780](https://arxiv.org/abs/2612.39780)|null|
+|**2026-12-23**|**What Does Domain Knowledge Add to a Small Protein Language Model?**|Ramayanam Naga Achyuth et.al.|[2612.39698](https://arxiv.org/abs/2612.39698)|null|
+|**2026-12-22**|**ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes**|Ziyuan Gao et.al.|[2612.38469](https://arxiv.org/abs/2612.38469)|null|
+|**2026-12-23**|**Post-hoc detection of AI-generated proteins from sequence alone**|Jonathan R. Ouyang et.al.|[2612.38435](https://arxiv.org/abs/2612.38435)|null|
 |**2026-12-22**|**Non-parametric diffusion models for proteins**|Wujie Wang et.al.|[2612.37480](https://arxiv.org/abs/2612.37480)|null|
 |**2026-12-22**|**Situating Memory for Embodied Navigation**|Zhaocheng Li et.al.|[2612.37020](https://arxiv.org/abs/2612.37020)|null|
 |**2026-12-21**|**Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice**|Kang Xu et.al.|[2612.34632](https://arxiv.org/abs/2612.34632)|null|
@@ -435,7 +439,7 @@
 |**2026-01-08**|**Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model**|Justin Airas et.al.|[2601.05388](http://arxiv.org/abs/2601.05388)|null|
 |**2026-01-07**|**Bayes-PD: Exploring a Sequence to Binding Bayesian Neural Network model trained on Phage Display data**|Ilann Amiaud-Plachy et.al.|[2601.03930](http://arxiv.org/abs/2601.03930)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Enzyme Design & Prediction
 
@@ -485,7 +489,7 @@
 |**2025-11-29**|**EnzyCLIP: A Cross-Attention Dual Encoder Framework with Contrastive Learning for Predicting Enzyme Kinetic Constants**|Anas Aziz Khan et.al.|[2512.00379](http://arxiv.org/abs/2512.00379)|null|
 |**2025-11-24**|**Beyond Protein Language Models: An Agentic LLM Framework for Mechanistic Enzyme Design**|Bruno Jacob et.al.|[2511.19423](http://arxiv.org/abs/2511.19423)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Antibody, Antigen & Vaccine
 
@@ -610,12 +614,17 @@
 |**2025-12-11**|**LLMs Can Assist with Proposal Selection at Large User Facilities**|Lijie Ding et.al.|[2512.10895](http://arxiv.org/abs/2512.10895)|null|
 |**2025-12-10**|**Exploring Protein Language Model Architecture-Induced Biases for Antibody Comprehension**|Mengren et.al.|[2512.09894](http://arxiv.org/abs/2512.09894)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Genomics & Regulatory Sequence
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Endogenous negative controls resolve missing-control bias in human atlases**|Kai Guo et.al.|[2612.40173](https://arxiv.org/abs/2612.40173)|null|
+|**2026-12-23**|**CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data**|Yuyang Sun et.al.|[2612.39806](https://arxiv.org/abs/2612.39806)|null|
+|**2026-12-23**|**Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages**|Kshitiz Regmi et.al.|[2612.39329](https://arxiv.org/abs/2612.39329)|null|
+|**2026-12-23**|**Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?**|Nicholas Chen et.al.|[2612.39205](https://arxiv.org/abs/2612.39205)|null|
+|**2026-12-23**|**When Independent Noise Outranks Correlated Signal: Max-Selection Bias in Random Forests**|Alison Durst et.al.|[2612.38959](https://arxiv.org/abs/2612.38959)|null|
 |**2026-12-23**|**Capabilities of Gemini 4 in Medicine**|Samuel Schmidgall et.al.|[2612.38225](https://arxiv.org/abs/2612.38225)|null|
 |**2026-12-22**|**BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics**|Amlan Audri et.al.|[2612.38052](https://arxiv.org/abs/2612.38052)|null|
 |**2026-12-22**|**StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics**|Sepehr Salem Ghahfarokhi et.al.|[2612.37993](https://arxiv.org/abs/2612.37993)|null|
@@ -1405,12 +1414,13 @@
 |**2026-01-12**|**Histopathology-centered Computational Evolution of Spatial Omics: Integration, Mapping, and Foundation Models**|Ninghui Hao et.al.|[2601.07826](http://arxiv.org/abs/2601.07826)|null|
 |**2026-01-12**|**Estimators for Substitution Rates in Genomes from Read Data**|Shiv Pratap Singh Rathore et.al.|[2601.07546](http://arxiv.org/abs/2601.07546)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Single-cell & Spatial Multi-omics
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data**|Yuyang Sun et.al.|[2612.39806](https://arxiv.org/abs/2612.39806)|null|
 |**2026-12-22**|**A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics**|Sadia Ruhama et.al.|[2612.37767](https://arxiv.org/abs/2612.37767)|null|
 |**2026-12-22**|**Scalable Supervised Optimal Transport of Gaussian Mixture Models**|Damin Kühn et.al.|[2612.37146](https://arxiv.org/abs/2612.37146)|null|
 |**2026-12-21**|**Exploring multicellular regulatory networks with a multi-agent AI system**|Xiao Xiao et.al.|[2612.35868](https://arxiv.org/abs/2612.35868)|null|
@@ -1663,12 +1673,14 @@
 |**2025-12-24**|**INSIGHT: Spatially resolved survival modelling from routine histology crosslinked with molecular profiling reveals prognostic epithelial-immune axes in stage II/III colorectal cancer**|Piotr Keller et.al.|[2512.22262](http://arxiv.org/abs/2512.22262)|null|
 |**2026-01-05**|**SpatialBench: Can Agents Analyze Real-World Spatial Biology Data?**|Kenny Workman et.al.|[2512.21907](http://arxiv.org/abs/2512.21907)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Drug Discovery & Interaction
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Multiparameter Persistent Topological Laplacians for Drug Discovery**|Md Joshem Uddin et.al.|[2612.39413](https://arxiv.org/abs/2612.39413)|null|
+|**2026-12-23**|**Cluster Structure Predicts and Improves Transfer Across Graphs**|Ayan Chatterjee et.al.|[2612.39367](https://arxiv.org/abs/2612.39367)|null|
 |**2026-12-22**|**Scaling Graph Neural Bandits to Million-Molecule Virtual Screening**|Zakaria Shams Siam et.al.|[2612.37496](https://arxiv.org/abs/2612.37496)|null|
 |**2026-12-22**|**Joint Finite-Power Feasibility for RSMA-Enabled ISAC with Imperfect Cancellation and Signal-Dependent Clutter**|Surya Harsha et.al.|[2612.36870](https://arxiv.org/abs/2612.36870)|null|
 |**2026-12-22**|**How Cut Layers and Protocols Shape the Generalization of Split Learning**|Yifei Liang et.al.|[2612.36372](https://arxiv.org/abs/2612.36372)|null|
@@ -1978,12 +1990,22 @@
 |**2026-01-08**|**Surface-based Molecular Design with Multi-modal Flow Matching**|Fang Wu et.al.|[2601.04506](http://arxiv.org/abs/2601.04506)|null|
 |**2026-01-07**|**A Comprehensive Computational Framework for Materials Design, Ab Initio Modeling, and Molecular Docking**|Md Rakibul Karim Akanda et.al.|[2601.04186](http://arxiv.org/abs/2601.04186)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Biological Generative & Foundation Models
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**What Language Model Agents Can Infer from the Weights of DNA and Protein Models**|Charalampos Koilakos et.al.|[2612.39780](https://arxiv.org/abs/2612.39780)|null|
+|**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744](https://arxiv.org/abs/2612.39744)|null|
+|**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639](https://arxiv.org/abs/2612.39639)|null|
+|**2026-12-23**|**When Where Obscures What: Positional Shortcuts in Masked Image Modeling**|Gabriel Y. Arteaga et.al.|[2612.39544](https://arxiv.org/abs/2612.39544)|null|
+|**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Kunyi Tang et.al.|[2612.39328](https://arxiv.org/abs/2612.39328)|null|
+|**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Zeyad Asayed et.al.|[2612.38800](https://arxiv.org/abs/2612.38800)|null|
+|**2026-12-23**|**LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](https://arxiv.org/abs/2612.38755)|null|
+|**2026-12-23**|**Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease**|Saurav Dosi et.al.|[2612.38638](https://arxiv.org/abs/2612.38638)|null|
+|**2026-12-23**|**VOX: Language Models Speak in Waveforms**|Albert Du et.al.|[2612.38633](https://arxiv.org/abs/2612.38633)|null|
+|**2026-12-23**|**Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning**|Wuhao Wang et.al.|[2612.38580](https://arxiv.org/abs/2612.38580)|null|
 |**2026-12-23**|**RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching**|Navid Hassan Zadeh et.al.|[2612.38131](https://arxiv.org/abs/2612.38131)|null|
 |**2026-12-22**|**Higher-order Lie group solvers for protein backbone generative models**|Barbora Barancikova et.al.|[2612.37989](https://arxiv.org/abs/2612.37989)|null|
 |**2026-12-22**|**Generative sea ice forecasting with data-driven weather ensembles**|Andrew McDonald et.al.|[2612.37961](https://arxiv.org/abs/2612.37961)|null|
@@ -3402,12 +3424,17 @@
 |**2026-01-13**|**Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures**|Sucheta Ghosh et.al.|[2601.08549](http://arxiv.org/abs/2601.08549)|null|
 |**2026-01-13**|**Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies**|Zeyang Li et.al.|[2601.08136](http://arxiv.org/abs/2601.08136)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Systems Biology & Knowledge Graphs
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data**|Yuyang Sun et.al.|[2612.39806](https://arxiv.org/abs/2612.39806)|null|
+|**2026-12-23**|**What Does Domain Knowledge Add to a Small Protein Language Model?**|Ramayanam Naga Achyuth et.al.|[2612.39698](https://arxiv.org/abs/2612.39698)|null|
+|**2026-12-23**|**The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions**|Hicham El Kaissi et.al.|[2612.39004](https://arxiv.org/abs/2612.39004)|null|
+|**2026-12-23**|**FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data**|Wilson Wang et.al.|[2612.38919](https://arxiv.org/abs/2612.38919)|null|
+|**2026-12-23**|**The INTENT Ontology: An Ontology for Intent-based Data Operation in the Computing Continuum**|Lorenzo Balzotti et.al.|[2612.38793](https://arxiv.org/abs/2612.38793)|null|
 |**2026-12-23**|**More Than Addiction: A Sociotechnical Account of Student Dependency on GenAI**|Lingqing Wang et.al.|[2612.38248](https://arxiv.org/abs/2612.38248)|null|
 |**2026-12-23**|**Structured Kinematic Routing for Unified Action Difference Reasoning**|Xirui Teng et.al.|[2612.38162](https://arxiv.org/abs/2612.38162)|null|
 |**2026-12-22**|**maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis**|Bharath Muppasani et.al.|[2612.38064](https://arxiv.org/abs/2612.38064)|null|
@@ -4181,12 +4208,22 @@
 |**2026-01-12**|**Building Faculty Expertise Ontology using Protege: Enhancing Academic Library Research Services**|Snehasish Paul et.al.|[2601.07451](http://arxiv.org/abs/2601.07451)|null|
 |**2026-01-12**|**Einstein's Worries and Actual Physics: Beyond Pilot Waves**|Partha Ghose et.al.|[2601.07441](http://arxiv.org/abs/2601.07441)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Medical Imaging & Evolution
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning**|Hanbing Liu et.al.|[2612.40257](https://arxiv.org/abs/2612.40257)|null|
+|**2026-12-23**|**Autoencoders Unlock Hidden Thermodynamic Structure from Nanodiffraction Images of Amorphous Metals**|Rahul Meena et.al.|[2612.39916](https://arxiv.org/abs/2612.39916)|null|
+|**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](https://arxiv.org/abs/2612.39731)|null|
+|**2026-12-23**|**A Covariate-Driven Branching Process Model with Sibling Dependence**|Nancy L. Garcia et.al.|[2612.39681](https://arxiv.org/abs/2612.39681)|null|
+|**2026-12-23**|**When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification**|Anastasia Agafina et.al.|[2612.39584](https://arxiv.org/abs/2612.39584)|null|
+|**2026-12-23**|**RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics**|Johannes Moll et.al.|[2612.39475](https://arxiv.org/abs/2612.39475)|null|
+|**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Sicheng Yang et.al.|[2612.39464](https://arxiv.org/abs/2612.39464)|null|
+|**2026-12-23**|**Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb $_{1-x}$Sn$_x$ Se**|Seokjin Bae et.al.|[2612.39436](https://arxiv.org/abs/2612.39436)|null|
+|**2026-12-23**|**Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs**|Athena Caesura et.al.|[2612.39406](https://arxiv.org/abs/2612.39406)|null|
+|**2026-12-23**|**Josephson Spin Resonance: dc Detection of Single-Spin Coherence Driven by the ac Josephson Effect**|Tomás M. Sintes-Pineda et.al.|[2612.39365](https://arxiv.org/abs/2612.39365)|null|
 |**2026-12-23**|**Revealing hidden superconducting symmetry with spin-polarised quasiparticle interference**|Matthew Bunney et.al.|[2612.38308](https://arxiv.org/abs/2612.38308)|null|
 |**2026-12-23**|**Overcoming Stochastic Flux Trapping in Superconducting Circuits**|Brenna Petrelli et.al.|[2612.38283](https://arxiv.org/abs/2612.38283)|null|
 |**2026-12-23**|**UV-induced negative growth of In nanodroplets and mounds from ultrathin In layers on sublimated InP(110)**|Songphol Kanjanachuchai et.al.|[2612.38186](https://arxiv.org/abs/2612.38186)|null|
@@ -5745,7 +5782,7 @@
 |**2026-01-16**|**Self-learned representation-guided latent diffusion model for breast cancer classification in deep ultraviolet whole surface images**|Pouya Afshin et.al.|[2601.10917](http://arxiv.org/abs/2601.10917)|null|
 |**2026-01-15**|**Combining laser ablation and Sol-Gel techniques for the synthesis of nanostructured organic-inorganic matrices**|E. Haro-Poniatowski et.al.|[2601.10889](http://arxiv.org/abs/2601.10889)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/ai4bio-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/ai4bio-arxiv-daily/graphs/contributors
