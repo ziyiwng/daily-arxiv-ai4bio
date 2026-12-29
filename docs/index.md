@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models**|Mufan Qiu et.al.|[2612.43002](https://arxiv.org/abs/2612.43002)|null|
+|**2026-12-25**|**SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets**|Chenyu Bi et.al.|[2612.42104](https://arxiv.org/abs/2612.42104)|null|
 |**2026-12-23**|**What Language Model Agents Can Infer from the Weights of DNA and Protein Models**|Charalampos Koilakos et.al.|[2612.39780](https://arxiv.org/abs/2612.39780)|null|
 |**2026-12-23**|**What Does Domain Knowledge Add to a Small Protein Language Model?**|Ramayanam Naga Achyuth et.al.|[2612.39698](https://arxiv.org/abs/2612.39698)|null|
 |**2026-12-22**|**ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes**|Ziyuan Gao et.al.|[2612.38469](https://arxiv.org/abs/2612.38469)|null|
@@ -438,7 +440,7 @@ layout: default
 |**2026-12-04**|**Sparse Autoencoder Features Causally Influence Active-Site Token Predictions**|Amartya Hatua et.al.|[2612.07896](https://arxiv.org/abs/2612.07896)|null|
 |**2026-11-09**|**KineCouple: Substrate-conditioned residual readout for enzyme kinetic prediction**|Chun Kang et.al.|[2611.09377](https://arxiv.org/abs/2611.09377)|null|
 |**2026-11-05**|**RIVER: Evidence-guided multi-agent retrieval for enzyme--reaction discovery**|Yifan Chang et.al.|[2611.07757](https://arxiv.org/abs/2611.07757)|null|
-|**2026-11-08**|**EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design**|Genoria AI Team et.al.|[2611.06321](https://arxiv.org/abs/2611.06321)|null|
+|**2026-11-08**|**EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design**| Genoria AI Team et.al.|[2611.06321](https://arxiv.org/abs/2611.06321)|null|
 |**2026-10-17**|**Do in-silico metrics filter designed enzymes for catalysis?**|Ziqi Zhang et.al.|[2610.24437](https://arxiv.org/abs/2610.24437)|null|
 |**2026-10-12**|**PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models**|Max Achterweust et.al.|[2610.16980](https://arxiv.org/abs/2610.16980)|null|
 |**2026-09-28**|**Waggle: Learning One Anonymous Local Law for Self-Organizing LLM Swarms**|Mingxi Zou et.al.|[2609.34136](https://arxiv.org/abs/2609.34136)|null|
@@ -482,7 +484,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-21**|**The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge**|Adrián Ghajari et.al.|[2612.34382](https://arxiv.org/abs/2612.34382)|null|
 |**2026-12-20**|**A Multi-Signal Dataset for Evaluating Real-World Photographs: Human Preferences, Automatic Metrics, and Platform Interactions**|Liyun Wang et.al.|[2612.33193](https://arxiv.org/abs/2612.33193)|null|
-|**2026-12-17**|**Latent-X3: Antibody Design for Frontier Therapeutic Challenges**|Latent Labs Team et.al.|[2612.28900](https://arxiv.org/abs/2612.28900)|null|
+|**2026-12-17**|**Latent-X3: Antibody Design for Frontier Therapeutic Challenges**| Latent Labs Team et.al.|[2612.28900](https://arxiv.org/abs/2612.28900)|null|
 |**2026-12-13**|**Do Large Language Models Read Mental States Consistently? Assessing Mental-State Recognition Using the Reading the Mind in the Eyes Test**|Thi Phuong Anh Dang et.al.|[2612.28693](https://arxiv.org/abs/2612.28693)|null|
 |**2026-12-15**|**Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search**|Yanji He et.al.|[2612.24822](https://arxiv.org/abs/2612.24822)|null|
 |**2026-12-15**|**EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction**|Yijingxiu Lu et.al.|[2612.23929](https://arxiv.org/abs/2612.23929)|null|
@@ -603,6 +605,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**A Quantum-Accelerated Grassmannian Framework for Data Analysis**|Xiang Xiang Wang et.al.|[2612.42182](https://arxiv.org/abs/2612.42182)|null|
+|**2026-12-25**|**Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models**|Mohammad Aman Ullah Al Amin et.al.|[2612.41682](https://arxiv.org/abs/2612.41682)|null|
 |**2026-12-24**|**Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling**|Ritesh Yadav et.al.|[2612.41242](https://arxiv.org/abs/2612.41242)|null|
 |**2026-12-24**|**What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database**|Y-h. Taguchi et.al.|[2612.40985](https://arxiv.org/abs/2612.40985)|null|
 |**2026-12-24**|**Experimental design and scoring shape model rankings across biological AI benchmarks**|Tian Cai et.al.|[2612.40659](https://arxiv.org/abs/2612.40659)|null|
@@ -1665,6 +1669,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**Restoring price signals in electricity markets: A rule-based alternative to cost-plus regulation**|Erkan Erdogdu et.al.|[2612.42979](https://arxiv.org/abs/2612.42979)|null|
+|**2026-12-25**|**SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets**|Chenyu Bi et.al.|[2612.42104](https://arxiv.org/abs/2612.42104)|null|
 |**2026-12-23**|**Multiparameter Persistent Topological Laplacians for Drug Discovery**|Md Joshem Uddin et.al.|[2612.39413](https://arxiv.org/abs/2612.39413)|null|
 |**2026-12-23**|**Cluster Structure Predicts and Improves Transfer Across Graphs**|Ayan Chatterjee et.al.|[2612.39367](https://arxiv.org/abs/2612.39367)|null|
 |**2026-12-22**|**Scaling Graph Neural Bandits to Million-Molecule Virtual Screening**|Zakaria Shams Siam et.al.|[2612.37496](https://arxiv.org/abs/2612.37496)|null|
@@ -1980,6 +1986,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**Spatio-Temporal Transformers For Long Term NDVI Prediction**|Ido Faran et.al.|[2612.43013](https://arxiv.org/abs/2612.43013)|null|
+|**2026-12-26**|**Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters**|Yi Zhang et.al.|[2612.42929](https://arxiv.org/abs/2612.42929)|null|
+|**2026-12-26**|**Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics**|Abderraouf Maoudj et.al.|[2612.42910](https://arxiv.org/abs/2612.42910)|null|
+|**2026-12-26**|**CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound**|Bishram Acharya et.al.|[2612.42631](https://arxiv.org/abs/2612.42631)|null|
+|**2026-12-26**|**Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review**|Junda Ying et.al.|[2612.42595](https://arxiv.org/abs/2612.42595)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](https://arxiv.org/abs/2612.42455)|null|
+|**2026-12-25**|**Geometry-Aware Dual-Stage Self-Supervised Learning with a Unified Objective and Cross-Level Filtering**|Mohamed Mahmoud Amar et.al.|[2612.42424](https://arxiv.org/abs/2612.42424)|null|
+|**2026-12-25**|**Probabilistic inference of air-carbon ablation model parameters using conditional flow matching**|Vijay B. Mohan Ramu et.al.|[2612.42399](https://arxiv.org/abs/2612.42399)|null|
+|**2026-12-25**|**PhenoMap: Phenological Neural Fields for Ecological Mapping**|Daniel Cher et.al.|[2612.42360](https://arxiv.org/abs/2612.42360)|null|
+|**2026-12-25**|**Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers**|Pourya Moghadam et.al.|[2612.42348](https://arxiv.org/abs/2612.42348)|null|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](https://arxiv.org/abs/2612.41454)|null|
 |**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](https://arxiv.org/abs/2612.41449)|null|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|
@@ -3422,6 +3438,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research**|Xiangru Wang et.al.|[2612.42468](https://arxiv.org/abs/2612.42468)|null|
+|**2026-12-25**|**Dynamic-OEH: Tag-Maintained Euler-Tour Monoid Trees and Laminar-Quotient Disjoint Decomposition for Churn-Resilient Hierarchy and Dense-DAG Roll-Ups**|Sandeep Kunkunuru et.al.|[2612.41868](https://arxiv.org/abs/2612.41868)|null|
+|**2026-12-24**|**Simulation-Free Variational Inference for Latent Continuous-Time Markov Chains**|Giosue Migliorini et.al.|[2612.41583](https://arxiv.org/abs/2612.41583)|null|
+|**2026-12-24**|**AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health**|Biplav Srivastava et.al.|[2612.41541](https://arxiv.org/abs/2612.41541)|null|
 |**2026-12-24**|**Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era**|Ravi Venugopal et.al.|[2612.41280](https://arxiv.org/abs/2612.41280)|null|
 |**2026-12-24**|**Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS**|Jyoti Leeka et.al.|[2612.40654](https://arxiv.org/abs/2612.40654)|null|
 |**2026-12-23**|**CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data**|Yuyang Sun et.al.|[2612.39806](https://arxiv.org/abs/2612.39806)|null|
@@ -4206,6 +4226,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**The Price of Learning a High-Dimensional Template for Exact Group-Label Recovery in the Critical Window**|Yiling Xie et.al.|[2612.42832](https://arxiv.org/abs/2612.42832)|null|
+|**2026-12-26**|**Learning Renormalization Flows without Prior Physical Knowledge**|Ruocheng Wang et.al.|[2612.42695](https://arxiv.org/abs/2612.42695)|null|
+|**2026-12-26**|**AgenticVCE: Explaining Black-Box Image Classifiers through Sequential Visual Counterfactual Explanations**|Chao Wang et.al.|[2612.42641](https://arxiv.org/abs/2612.42641)|null|
+|**2026-12-26**|**Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper**|Runchen Zhou et.al.|[2612.42513](https://arxiv.org/abs/2612.42513)|null|
+|**2026-12-26**|**A fast hierarchical radial basis functions method to reconstruct surfaces**|Haowei Liu et.al.|[2612.42505](https://arxiv.org/abs/2612.42505)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](https://arxiv.org/abs/2612.42455)|null|
+|**2026-12-26**|**Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters**|Yuwen Chen et.al.|[2612.42442](https://arxiv.org/abs/2612.42442)|null|
+|**2026-12-25**|**Digital holography-assisted differential phase contrast microscopy for full-spectrum phase reconstruction**|Hu Liu et.al.|[2612.42112](https://arxiv.org/abs/2612.42112)|null|
+|**2026-12-25**|**Global Convergence of the Randomly Initialized Generalized Power Method for O(3) Synchronization under GOE Noise**|Wenzhao Zhang et.al.|[2612.42054](https://arxiv.org/abs/2612.42054)|null|
+|**2026-12-25**|**Orientational disorder of local polarization tracks piezoelectricity in (K,Na)NbO3-based lead-free ceramics**|Huajie Luo et.al.|[2612.42027](https://arxiv.org/abs/2612.42027)|null|
 |**2026-12-24**|**Disease Foundation**|Pedro R. A. S. Bassi et.al.|[2612.41372](https://arxiv.org/abs/2612.41372)|null|
 |**2026-12-24**|**Institutional Interventions and the Evolutionary Dynamics of University-Enterprise Collaboration: An Asymmetric Coordination Game Analysis**|Toan Thang Nguyen et.al.|[2612.41300](https://arxiv.org/abs/2612.41300)|null|
 |**2026-12-24**|**Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift**|Akshay Bhagwan Sonawane et.al.|[2612.41253](https://arxiv.org/abs/2612.41253)|null|
