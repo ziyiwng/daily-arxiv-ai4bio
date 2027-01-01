@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges**|Hyeongwoo Kim et.al.|[2612.49822](https://arxiv.org/abs/2612.49822)|null|
+|**2026-12-30**|**General-purpose LLMs outperform protein foundation models in designing protein circular permutation**|Yikun Zhang et.al.|[2612.48402](https://arxiv.org/abs/2612.48402)|null|
 |**2026-12-30**|**Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models**|Edric Castel C. Hao et.al.|[2612.48044](https://arxiv.org/abs/2612.48044)|null|
 |**2026-12-27**|**Recovering variant-effect signals beyond protein language model likelihood**|Hongyi Gao et.al.|[2612.47314](https://arxiv.org/abs/2612.47314)|null|
 |**2026-12-29**|**Stronger Baselines for Text-Guided Protein Design**|Yifan Deng et.al.|[2612.46659](https://arxiv.org/abs/2612.46659)|null|
@@ -487,8 +489,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation**|Chak-Wing Mak et.al.|[2612.47800](https://arxiv.org/abs/2612.47800)|null|
 |**2026-12-28**|**Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders**|Yaoshuo Wu et.al.|[2612.45094](https://arxiv.org/abs/2612.45094)|null|
-|**2026-12-28**|**Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design**|Xinwu Ye et.al.|[2612.44950](https://arxiv.org/abs/2612.44950)|null|
+|**2026-12-30**|**Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design**|Xinwu Ye et.al.|[2612.44950](https://arxiv.org/abs/2612.44950)|null|
 |**2026-12-28**|**Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations**|Taishi Yamaoka et.al.|[2612.44355](https://arxiv.org/abs/2612.44355)|null|
 |**2026-12-27**|**When rubric scores hide critical failures in human-AI evaluation**|Thanh Tai Duong et.al.|[2612.43295](https://arxiv.org/abs/2612.43295)|null|
 |**2026-12-27**|**Agreement Where It Counts: LLM Judge Validity at the Decision Boundary**|Vignesh Balaji et.al.|[2612.43286](https://arxiv.org/abs/2612.43286)|null|
@@ -615,6 +618,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks**|Zehong Wang et.al.|[2612.49864](https://arxiv.org/abs/2612.49864)|null|
+|**2026-12-31**|**BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models**|Hyunwoong Bae et.al.|[2612.49633](https://arxiv.org/abs/2612.49633)|null|
+|**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
+|**2026-12-30**|**Supervised Machine Learning Enables Portable, Reference-Free Imputation of Common Structural Variants**|Dat Thanh Nguyen et.al.|[2612.49451](https://arxiv.org/abs/2612.49451)|null|
+|**2026-12-30**|**Visualizing the Evolution of High-Dimensional Data with Temporal UMAP**|Maximilian Noichl et.al.|[2612.48599](https://arxiv.org/abs/2612.48599)|null|
+|**2026-12-30**|**Partial Correlation Network Estimation by Semismooth Newton Methods**|Dongwon Kim et.al.|[2612.48481](https://arxiv.org/abs/2612.48481)|null|
+|**2026-12-30**|**CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations**|Mutian Hong et.al.|[2612.48313](https://arxiv.org/abs/2612.48313)|null|
 |**2026-12-30**|**E-Value Aggregation for Robust GhostKnockoff Inference under Covariance Misspecification**|Jiaheng Fang et.al.|[2612.48027](https://arxiv.org/abs/2612.48027)|null|
 |**2026-12-30**|**StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome**|Yaonan Qu et.al.|[2612.47639](https://arxiv.org/abs/2612.47639)|null|
 |**2026-12-29**|**Commutative Algebra Uncovers Pathogens across Viruses and Bacteria**|Alice Wachira et.al.|[2612.47424](https://arxiv.org/abs/2612.47424)|null|
@@ -1692,6 +1702,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction**|Shuai Wang et.al.|[2612.50174](https://arxiv.org/abs/2612.50174)|null|
+|**2026-12-31**|**GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving**|Ziyang Cheng et.al.|[2612.50156](https://arxiv.org/abs/2612.50156)|null|
+|**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
 |**2026-12-29**|**GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields**|Ofir Gilad et.al.|[2612.46515](https://arxiv.org/abs/2612.46515)|null|
 |**2026-12-29**|**SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction**|Wenbo Zhang et.al.|[2612.45780](https://arxiv.org/abs/2612.45780)|null|
 |**2026-12-26**|**Restoring price signals in electricity markets: A rule-based alternative to cost-plus regulation**|Erkan Erdogdu et.al.|[2612.42979](https://arxiv.org/abs/2612.42979)|null|
@@ -2011,6 +2024,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics**|Lingzhi Chen et.al.|[2612.50112](https://arxiv.org/abs/2612.50112)|null|
+|**2026-12-31**|**Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models**|Weiming Song et.al.|[2612.49921](https://arxiv.org/abs/2612.49921)|null|
+|**2026-12-31**|**DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving**|Yubing Gao et.al.|[2612.49845](https://arxiv.org/abs/2612.49845)|null|
+|**2026-12-31**|**Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning**|Yi Yang et.al.|[2612.49778](https://arxiv.org/abs/2612.49778)|null|
+|**2026-12-31**|**Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport**|Junda Ying et.al.|[2612.49772](https://arxiv.org/abs/2612.49772)|null|
+|**2026-12-30**|**Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction**|Aaron Shah et.al.|[2612.49493](https://arxiv.org/abs/2612.49493)|null|
+|**2026-12-30**|**Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning**|Viet Dung Nguyen et.al.|[2612.49355](https://arxiv.org/abs/2612.49355)|null|
+|**2026-12-30**|**PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning**|Yiming Ma et.al.|[2612.49350](https://arxiv.org/abs/2612.49350)|null|
+|**2026-12-30**|**PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation**|Hongyu Lan et.al.|[2612.49205](https://arxiv.org/abs/2612.49205)|null|
+|**2026-12-30**|**A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models**|Jaemoo Choi et.al.|[2612.49175](https://arxiv.org/abs/2612.49175)|null|
 |**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Wentao Li et.al.|[2612.48191](https://arxiv.org/abs/2612.48191)|null|
 |**2026-12-30**|**Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching**|Genpei Zhang et.al.|[2612.48177](https://arxiv.org/abs/2612.48177)|null|
 |**2026-12-30**|**Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling**|Rachid El Montassir et.al.|[2612.48169](https://arxiv.org/abs/2612.48169)|null|
@@ -3483,8 +3506,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
+|**2026-12-30**|**Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction**|Agnik Saha et.al.|[2612.49363](https://arxiv.org/abs/2612.49363)|null|
+|**2026-12-30**|**Can a Sensorgram Remember More than a Refractive Index? Nonequilibrium Dynamics in Plasmonic Biosensing**|Giuseppina Simone et.al.|[2612.48741](https://arxiv.org/abs/2612.48741)|null|
 |**2026-12-30**|**Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents**|Viet-Cuong Huynh et.al.|[2612.48057](https://arxiv.org/abs/2612.48057)|null|
 |**2026-12-29**|**Augmented Graph Neural Networks for chemical classification**|Aditya Ganesh Khedekar et.al.|[2612.47896](https://arxiv.org/abs/2612.47896)|null|
+|**2026-12-30**|**An Epistemic Logic of Reality, Illusion, and Self-Knowledge Inspired by Advaita Vedanta in Hindu Philosophy**|Benyamin Ghojogh et.al.|[2612.47808](https://arxiv.org/abs/2612.47808)|null|
 |**2026-12-29**|**Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents**|Puyu Wang et.al.|[2612.47277](https://arxiv.org/abs/2612.47277)|null|
 |**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103](https://arxiv.org/abs/2612.47103)|null|
 |**2026-12-29**|**GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport**|Heather A. Harrington et.al.|[2612.46729](https://arxiv.org/abs/2612.46729)|null|
@@ -4283,6 +4310,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**The Return of Classical Operators: Medical Image Segmentation in the LLM Era**|Qing Xu et.al.|[2612.50249](https://arxiv.org/abs/2612.50249)|null|
+|**2026-12-31**|**Biophysics-informed neural network (BioPINN) for spatial mapping of tissue fluidity**|Sahil Islam et.al.|[2612.50205](https://arxiv.org/abs/2612.50205)|null|
+|**2026-12-31**|**Nonlinear Optical Hallmarks of Layer-Stacking in MoS $_2$ Bilayers**|Aatif Ahmad et.al.|[2612.49901](https://arxiv.org/abs/2612.49901)|null|
+|**2026-12-31**|**Language models infer atomic structures from multimodal characterization data**|Charles Rhys Campbell et.al.|[2612.49797](https://arxiv.org/abs/2612.49797)|null|
+|**2026-12-31**|**Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning**|Yi Yang et.al.|[2612.49778](https://arxiv.org/abs/2612.49778)|null|
+|**2026-12-31**|**Axial polariton dispersion reveals diameter-dependent exciton-photon coupling in individual WS2 nanotubes**|Shuo Kong et.al.|[2612.49676](https://arxiv.org/abs/2612.49676)|null|
+|**2026-12-31**|**Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images**|Anqi Zhang et.al.|[2612.49638](https://arxiv.org/abs/2612.49638)|null|
+|**2026-12-30**|**Quantifying the opportunities and limitations of reactive vaccination against measles using a Bayesian-stochastic framework**|Mahmudul Bari Hridoy et.al.|[2612.49445](https://arxiv.org/abs/2612.49445)|null|
+|**2026-12-30**|**Spherical Beltrami Tensors: A Representation of Spherical Bijections for Map Compression and Cortical Registration**|Zhehao Xu et.al.|[2612.49405](https://arxiv.org/abs/2612.49405)|null|
+|**2026-12-30**|**Noise, precision, and speed in Schottky barrier mapping by ballistic electron emission microscopy**|S. Lilak et.al.|[2612.49375](https://arxiv.org/abs/2612.49375)|null|
 |**2026-12-30**|**Wavelet-Domain Multi-Scale Enhancement and Spectral Regularization for Semi-Supervised Ultrasound Image Segmentation**|Xinwei Zhang et.al.|[2612.48107](https://arxiv.org/abs/2612.48107)|null|
 |**2026-12-30**|**BeamLearner: Learnable apodization and super-resolution for delay-and-sum beamforming**|Christopher Hahne et.al.|[2612.48023](https://arxiv.org/abs/2612.48023)|null|
 |**2026-12-30**|**Spatiotemporal free-electron vortices**|Yeyang Sun et.al.|[2612.47993](https://arxiv.org/abs/2612.47993)|null|
