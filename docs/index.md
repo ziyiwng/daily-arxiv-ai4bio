@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Protein Structure & Engineering
@@ -618,6 +618,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Placental Superorders Created by the Gates of Hell to Walk into the Valleys of Eden: Body Mass, Evolutionary Rates and Ancestral Polymorphism Reveal a Rapid Radiation near the K-Pg Boundary**|Peter J. Waddell et.al.|[2612.51046](https://arxiv.org/abs/2612.51046)|null|
 |**2026-12-31**|**CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks**|Zehong Wang et.al.|[2612.49864](https://arxiv.org/abs/2612.49864)|null|
 |**2026-12-31**|**BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models**|Hyunwoong Bae et.al.|[2612.49633](https://arxiv.org/abs/2612.49633)|null|
 |**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
@@ -1441,6 +1442,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks**|Yinbo Liu et.al.|[2612.50643](https://arxiv.org/abs/2612.50643)|null|
 |**2026-12-29**|**Active Learning of Macromolecular Free-Energy Landscapes**|Pietro Faccioli et.al.|[2612.46449](https://arxiv.org/abs/2612.46449)|null|
 |**2026-12-27**|**Graph Fourier Enhancement and Dual Attention for Spatial Transcriptomics Clustering**|Jianping Mei et.al.|[2612.43254](https://arxiv.org/abs/2612.43254)|null|
 |**2026-12-27**|**CASAGE: Cell-Adaptive Spatial Aggregation for Single-Cell Gene Expression Prediction from Histology**|Lanfeng Zhong et.al.|[2612.43165](https://arxiv.org/abs/2612.43165)|null|
@@ -1702,6 +1704,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions**|Gennadi Glinsky et.al.|[2612.50318](https://arxiv.org/abs/2612.50318)|null|
 |**2026-12-31**|**P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction**|Shuai Wang et.al.|[2612.50174](https://arxiv.org/abs/2612.50174)|null|
 |**2026-12-31**|**GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving**|Ziyang Cheng et.al.|[2612.50156](https://arxiv.org/abs/2612.50156)|null|
 |**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
@@ -2024,6 +2027,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection**|Thi Thu Hang Nguyen et.al.|[2612.50930](https://arxiv.org/abs/2612.50930)|null|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](https://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536](https://arxiv.org/abs/2612.50536)|null|
+|**2026-12-31**|**When Does Flow Matching Identify the Coupling?**|Ruiyi Zhang et.al.|[2612.50449](https://arxiv.org/abs/2612.50449)|null|
+|**2026-12-31**|**Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**|Wenjie Chen et.al.|[2612.50343](https://arxiv.org/abs/2612.50343)|null|
+|**2026-12-31**|**Generative Energy-Based Models via Attractor Modeling**|William Gao et.al.|[2612.50291](https://arxiv.org/abs/2612.50291)|null|
 |**2026-12-31**|**GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics**|Lingzhi Chen et.al.|[2612.50112](https://arxiv.org/abs/2612.50112)|null|
 |**2026-12-31**|**Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models**|Weiming Song et.al.|[2612.49921](https://arxiv.org/abs/2612.49921)|null|
 |**2026-12-31**|**DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving**|Yubing Gao et.al.|[2612.49845](https://arxiv.org/abs/2612.49845)|null|
@@ -3506,6 +3515,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Semantic and Provenance-Aware Selection of Incident Response Playbooks through Attack-Graph-Based Repository Enrichment**|Mehdi Akbari Gurabi et.al.|[2612.50988](https://arxiv.org/abs/2612.50988)|null|
+|**2026-12-31**|**AMIS: Advanced Metadata Intelligent System**|Ala Eddine Laouir et.al.|[2612.50827](https://arxiv.org/abs/2612.50827)|null|
+|**2026-12-31**|**Arena-OM: Agent Harness for Ontology Matching Evaluation**|Zhangcheng Qiang et.al.|[2612.50420](https://arxiv.org/abs/2612.50420)|null|
+|**2026-12-31**|**Ontology World Models**|Jingyuan Wang et.al.|[2612.50332](https://arxiv.org/abs/2612.50332)|null|
 |**2026-12-31**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539](https://arxiv.org/abs/2612.49539)|null|
 |**2026-12-30**|**Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction**|Agnik Saha et.al.|[2612.49363](https://arxiv.org/abs/2612.49363)|null|
 |**2026-12-30**|**Can a Sensorgram Remember More than a Refractive Index? Nonequilibrium Dynamics in Plasmonic Biosensing**|Giuseppina Simone et.al.|[2612.48741](https://arxiv.org/abs/2612.48741)|null|
@@ -4310,6 +4323,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks**|Xin Xing et.al.|[2612.51005](https://arxiv.org/abs/2612.51005)|null|
+|**2026-12-31**|**Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis**|Paraskevas Pegios et.al.|[2612.50884](https://arxiv.org/abs/2612.50884)|null|
+|**2026-12-31**|**FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation**|Huaiyuan Peng et.al.|[2612.50793](https://arxiv.org/abs/2612.50793)|null|
 |**2026-12-31**|**The Return of Classical Operators: Medical Image Segmentation in the LLM Era**|Qing Xu et.al.|[2612.50249](https://arxiv.org/abs/2612.50249)|null|
 |**2026-12-31**|**Biophysics-informed neural network (BioPINN) for spatial mapping of tissue fluidity**|Sahil Islam et.al.|[2612.50205](https://arxiv.org/abs/2612.50205)|null|
 |**2026-12-31**|**Nonlinear Optical Hallmarks of Layer-Stacking in MoS $_2$ Bilayers**|Aatif Ahmad et.al.|[2612.49901](https://arxiv.org/abs/2612.49901)|null|
